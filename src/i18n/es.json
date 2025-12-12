@@ -1,0 +1,97 @@
+{
+  "menu": {
+    "motoAccessories": "Accesorios para motocicletas",
+    "accessories": "Accesorios para bicicletas",
+    "clothing": "Indumentaria de ciclismo",
+    "gear": "Equipo de ciclismo",
+    "bikeParts": "Piezas de bicicletas",
+    "offers": "Ofertas",
+    "contact": "Outlet",
+    "submitted": "Ver"
+  },
+  "banner": {
+    "title": "OFFICIAL STORE ROCKBROS",
+    "cta": "Ver accesorios"
+  },
+  "home": {
+    "headline": "Accesorios para bicicletas",
+    "bolso": "Bolso Monopatín Rockbros Impermeable Grande 3 litros",
+    "mask": "Máscara térmica de ciclismo Bicolor con Filtro para Invierno",
+    "gloves": "GUANTES CON FORRO TÉRMICO POLAR",
+    "holder": "Soporte Ajustable Rockbros De Celular Bicicletas Moto"
+  },
+  "product": {
+    "add": "Comprar",
+    "soldout": "Consultar"
+  },
+  "form": {
+    "title": "Formulario de contacto",
+    "name": "Nombre",
+    "email": "Email",
+    "message": "Mensaje",
+    "submit": "Enviar"
+  
+   
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro"
+  },
+  "lang": {
+    "es": "ES",
+    "en": "EN"
+  },
+  "institutional": {
+  "description": "Rockbros - accesorios e indumentaria para tu bicicleta"
+},
+"newsletter": {
+  "title": "Boletín por email",
+  "placeholder": "Tu email",
+  "button": "Registrarme"
+},
+"contact": {
+  "phone": "Teléfono",
+  "schedule": "Horario",
+  "address": "Dirección",
+  "phoneValue": "92 222 500",
+  "scheduleValue": "Lunes a viernes de 9 a 18 hs, sábado de 9 a 13 hs",
+  "addressValue": "Nueva Palmira 2166, La Comercial, Montevideo - Uruguay"
+},
+"products": {
+  "porta1": "Lentes Resistentes Para Competencias",
+  "grip": "Puño Mango Grip Caucho Aluminio",
+  "kit": "Porta Celular Para Bicicleta",
+  "porta2": "Bicicleta Original Resistente y Duraradera"
+},
+
+"footer": {
+  "nosotros": "Nosotros",
+  "empresa": "Empresa",
+  "contacto": "Contacto",
+  "soluciones": "Soluciones",
+  "destacados": "Destacados",
+  "categorias": "Categorías",
+  "nuevos": "Nuevos",
+  "ofertas": "Ofertas",
+  "outlet": "Outlet",
+  "ayuda": "Ayuda",
+  "condiciones": "Condiciones",
+  "micuenta": "Mi cuenta",
+  "boletin": "Boletín"
+},
+"finalMessage": {
+  "thanks": "¡Gracias por tu visita y regresa pronto!",
+  "copyright": "© Copyright 2025"
+},
+"offers": {
+  "helmet": "Casco MTB Pro -20%",
+  "gloves": "Guantes Gel -15%",
+  "glasses": "Lentes Resistentes -10%"
+},
+"form1": {
+  "noData": "No hay datos disponibles"
+}
+
+
+
+}

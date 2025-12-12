@@ -1,0 +1,94 @@
+{
+  "menu": {
+    "motoAccessories": "Motorcycle accessories",
+    "accessories": "Bicycle accessories",
+    "clothing": "Cycling clothing",
+    "gear": "Cycling equipment",
+    "bikeParts": "Bicycle parts",
+    "offers": "Offers",
+    "contact": "Outlet",
+    "submitted": "View"
+  },
+  "banner": {
+    "title": "OFFICIAL STORE ROCKBROS",
+    "cta": "View accessories"
+  },
+"home": {
+  "headline": "Bicycle Accessories",
+  "bolso": "Rockbros Waterproof Large Scooter Bag 3 Liters",
+  "mask": "Thermal Cycling Mask Bicolor with Winter Filter",
+  "gloves": "GLOVES WITH POLAR THERMAL LINING",
+  "holder": "Adjustable Rockbros Phone Holder for Bicycles and Motorcycles"
+},
+  "product": {
+    "add": "Buy",
+    "soldout": "Inquire"
+  },
+  "form": {
+    "title": "Contact form",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Send"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "lang": {
+    "es": "ES",
+    "en": "EN"
+  },
+  "institutional": {
+  "description": "Rockbros - accessories and clothing for your bicycle"
+},
+"newsletter": {
+  "title": "Email Newsletter",
+  "placeholder": "Your email",
+  "button": "Subscribe"
+},
+"contact": {
+  "phone": "Phone",
+  "schedule": "Schedule",
+  "address": "Address",
+  "phoneValue": "92 222 500",
+  "scheduleValue": "Monday to Friday 9am to 6pm, Saturday 9am to 1pm",
+  "addressValue": "Nueva Palmira 2166, La Comercial, Montevideo - Uruguay"
+},
+"footer": {
+  "nosotros": "About us",
+  "empresa": "Company",
+  "contacto": "Contact",
+  "soluciones": "Solutions",
+  "destacados": "Featured",
+  "categorias": "Categories",
+  "nuevos": "New arrivals",
+  "ofertas": "Offers",
+  "outlet": "Outlet",
+  "ayuda": "Help",
+  "condiciones": "Terms",
+  "micuenta": "My account",
+  "boletin": "Newsletter"
+},
+"finalMessage": {
+  "thanks": "Thank you for your visit, come back soon!",
+  "copyright": "© Copyright 2025"
+},
+"products": {
+  "porta1":"Durable glasses for competitions",
+  "grip": "Rubber Aluminum Grip Handle",
+  "kit": "Bike phone holder",
+  "porta2": "Original bike, resistant and durable"
+},
+"offers": {
+  "helmet": "MTB Pro Helmet -20%",
+  "gloves": "Gel Gloves -15%",
+  "glasses": "Durable Glasses -10%"
+},
+"form1": {
+  "noData": "No data available"
+}
+
+
+
+}
